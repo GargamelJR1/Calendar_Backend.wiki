@@ -30,3 +30,6 @@ Response: <br>
     "token": "eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImlhdCI6MTcxNDA2OTU5MiwiZXhwIjoxNzE0MTU1OTkyfQ.ucyL1KDCbBtfJ-i78BwwG2YjptF0q90AzIpU-WoPkChcE6hcX5cHITGAmVoau7bj"
 }` <br> <br>
 Wrong password or email will return 401 Unauthorized status
+
+### Using JWT token
+Set gained token as bearer token in Authorization header Http request
