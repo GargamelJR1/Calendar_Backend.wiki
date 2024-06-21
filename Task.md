@@ -1,4 +1,8 @@
-Add task sample JSON:
+# Tasks
+
+
+### Add task
+POST request to localhost:8080/task/add
 `{`
   `"name": "Sample Task",`
   `"description": "This is a sample task without subtasks",`
