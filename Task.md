@@ -2,7 +2,8 @@
 
 
 ### Add task
-POST request to localhost:8080/task/add
+POST request to localhost:8080/task/add <br>
+example <br>
 `{`
   `"name": "Sample Task",`
   `"description": "This is a sample task without subtasks",`
